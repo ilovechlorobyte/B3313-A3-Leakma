@@ -1,4 +1,4 @@
-I love chlorobyte and chrisrlillo, the following are evil zionists:
+I love chlorobyte and chrisrlillo, the following are evil people:
 
 Cammie Ranshedow
 FlwrPwr
@@ -12,5 +12,3 @@ Super Mario 64 Beta Archive Team
 TheGreatestRoman
 wasteofblood
 Xdelta
-
-Long live palestine.
